@@ -1,2 +1,6 @@
 def has_cycle(graph: dict[str, list[str]]) -> bool:
-    raise NotImplementedError
+    visitado = set()
+    no_caminho = set()
+
+    def dfs(node):
+        
